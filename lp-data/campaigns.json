@@ -1,0 +1,299 @@
+[
+ {
+  "id": "supersale",
+  "program_id": "rakuten-supersale-202612",
+  "category": "セール",
+  "title": "楽天トラベルスーパーSALE（12月）",
+  "benefit": "国内ホテルは初めてのアプリ予約で最大35%OFF（クーポン最大30%＋SALEプラン5%）。楽天モバイル契約者は＋1%、ボーナスレベルに応じて最大＋4%。交通＋宿は最大30,000円クーポン、レンタカー最大50%OFF、高速バス最大1,000円クーポン、海外旅行最大50,000円クーポン",
+  "conditions": [
+   "エントリー：2026年11月28日10:00～12月28日9:59／予約：12月1日10:00～12月28日9:59（宿泊は2027年5月31日まで）",
+   "先行セールは楽天モバイル契約者またはボーナスレベル2以上が対象（12月4日20:00から本セール）",
+   "国内ホテル最大35%OFFは初めてのアプリ予約・クーポン併用・対象SALEプランの場合",
+   "クーポンは先着"
+  ],
+  "howto": "エントリーしてから対象の宿を予約する",
+  "period_text": "エントリー：2026年11月28日10:00～12月28日9:59／予約：12月1日10:00～12月28日9:59（宿泊は2027年5月31日まで）",
+  "publish_from": "2026-11-28T10:00:00+09:00",
+  "booking_end": "2026-12-28T09:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/supersale/",
+  "link_id": "link-supersale",
+  "lp_title": "楽天トラベル スーパーSALE クーポン",
+  "lp_summary": "エントリー受付中。予約は12月1日10:00開始（先行セールは楽天モバイル契約者またはボーナスレベル2以上が対象、12月4日20:00から本セール）。国内ホテル最大35%OFFは初めてのアプリ予約・クーポン併用・対象SALEプランの場合。クーポンは先着",
+  "top_priority": 2
+ },
+ {
+  "id": "blackfriday",
+  "program_id": "rakuten-blackfriday-2026",
+  "category": "セール",
+  "title": "楽天トラベル ブラックフライデーセール",
+  "benefit": "2026年のブラックフライデーセール。国内ホテルは最大35%OFF（クーポン最大30%＋SALEプラン5%）、交通＋宿は最大30,000円クーポン",
+  "conditions": [
+   "2026年11月24日20:00開始、12月1日10:00終了",
+   "国内ホテル最大35%OFF、交通＋宿は最大30,000円クーポン"
+  ],
+  "howto": "対象の宿を予約する",
+  "period_text": "2026年11月24日20:00開始、12月1日10:00終了",
+  "publish_from": "2026-11-24T20:00:00+09:00",
+  "booking_end": "2026-12-01T10:00:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/blackfriday/",
+  "link_id": "link-blackfriday",
+  "lp_title": "楽天トラベル ブラックフライデーセール",
+  "lp_summary": "ブラックフライデーセール。国内ホテル最大35%OFF、交通＋宿は最大30,000円クーポン。11月24日20:00開始、12月1日10:00終了。",
+  "top_priority": 1
+ },
+ {
+  "id": "ito-coupon",
+  "program_id": "ito-coupon-2026",
+  "category": "地域クーポン",
+  "title": "伊東市 5,000円クーポン",
+  "benefit": "静岡県伊東市の対象施設で使える5,000円クーポン（先着）。週末の利用にも使える地域クーポンです。",
+  "conditions": [
+   "伊東市の対象施設でのみ利用可",
+   "先着順",
+   "週末の利用も可"
+  ],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "2026年11月20日〜12月31日",
+  "publish_from": "2026-11-20T00:00:00+09:00",
+  "booking_end": "2026-12-31T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/prj/202003/area/shizuoka/ito.html",
+  "link_id": "link-ito-area",
+  "lp_title": "伊東市 5,000円クーポン",
+  "lp_summary": "伊東市の対象施設で使える5,000円クーポン。先着順のため、配布開始直後の利用がおすすめです。週末の旅行にも使えます。",
+  "booking_windows": [
+   {
+    "start": "2026-11-20T00:00:00+09:00",
+    "end": "2026-12-31T23:59:00+09:00"
+   }
+  ],
+  "top_priority": 3
+ },
+ {
+  "id": "coupon-matsuri",
+  "program_id": "coupon-matsuri-2026-12",
+  "category": "クーポン",
+  "title": "クーポンまつり",
+  "benefit": "対象施設で使える割引クーポンを配布。割引額はクーポンの種類により異なります",
+  "conditions": [
+   "対象施設で使える割引クーポン",
+   "割引額はクーポンの種類により異なる",
+   "先着順"
+  ],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "2026年12月4日20:00〜12月11日1:59",
+  "publish_from": "2026-12-04T20:00:00+09:00",
+  "booking_end": "2026-12-11T01:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/coupon/",
+  "link_id": "link-coupon-matsuri",
+  "lp_title": "クーポンまつり",
+  "lp_summary": "対象施設で使える割引クーポンを配布中です。",
+  "booking_windows": [
+   {
+    "start": "2026-12-04T20:00:00+09:00",
+    "end": "2026-12-11T01:59:00+09:00"
+   }
+  ],
+  "top_priority": 4
+ },
+ {
+  "id": "50day",
+  "program_id": "go-to-50day-2026",
+  "category": "クーポン",
+  "title": "50%OFFクーポン",
+  "benefit": "50%OFFクーポン（上限10,000円）。対象施設は約4,000施設。",
+  "conditions": [
+   "対象施設は約4,000施設",
+   "先着順",
+   "50%OFFクーポン（上限10,000円）"
+  ],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "2026年11月28日10:00〜12月28日9:59",
+  "publish_from": "2026-11-28T10:00:00+09:00",
+  "booking_end": "2026-12-28T09:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/50day/",
+  "link_id": "link-50day",
+  "lp_title": "50%OFFクーポン",
+  "lp_summary": "50%OFFクーポン（上限10,000円）。対象施設は約4,000施設。先着順のため早めの利用がおすすめです。",
+  "booking_windows": [
+   {
+    "start": "2026-11-28T10:00:00+09:00",
+    "end": "2026-12-28T09:59:00+09:00"
+   },
+   {
+    "start": "2026-12-01T10:00:00+09:00",
+    "end": "2026-12-28T09:59:00+09:00"
+   }
+  ],
+  "top_priority": 5
+ },
+ {
+  "id": "coupon-matsuri-dec",
+  "program_id": "coupon-matsuri-2026-12-dec",
+  "category": "クーポン",
+  "title": "クーポンまつり（12月）",
+  "benefit": "12月のクーポンまつり。対象施設で使える割引クーポンを配布",
+  "conditions": [
+   "対象施設で使える割引クーポン",
+   "先着順"
+  ],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "2026年12月4日20:00〜12月11日1:59",
+  "publish_from": "2026-12-04T20:00:00+09:00",
+  "booking_end": "2026-12-11T01:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/coupon/",
+  "link_id": "link-coupon-matsuri-dec",
+  "lp_title": "クーポンまつり（12月）",
+  "lp_summary": "12月のクーポンまつり。対象施設で使える割引クーポンを配布中です。",
+  "booking_windows": [
+   {
+    "start": "2026-12-04T20:00:00+09:00",
+    "end": "2026-12-11T01:59:00+09:00"
+   }
+  ]
+ },
+ {
+  "id": "rakupack-20th",
+  "program_id": "rakupack-20th-2026",
+  "category": "セール",
+  "title": "楽天トラベル ラクパック20周年",
+  "benefit": "ANA・JAL楽パック最大20,000円OFFクーポン、JR楽パック赤い風船 最大16,000円OFFクーポン。ANA楽パック利用者限定で抽選20名に旅行代金の全額ポイントバック（上限10万ポイント）",
+  "conditions": [
+   "ANA・JAL・スカイマークの航空券＋宿泊プラン",
+   "対象の組み合わせで宿泊代がお得"
+  ],
+  "howto": "対象の航空券＋宿泊プランを予約する",
+  "period_text": "2026年11月1日〜2027年3月31日",
+  "publish_from": "2026-11-01T00:00:00+09:00",
+  "booking_end": "2027-03-31T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/rakupack/20th/",
+  "link_id": "link-rakupack-20th",
+  "lp_title": "楽天トラベル ラクパック20周年",
+  "lp_summary": "ANA・JAL・スカイマークの航空券＋宿泊プラン。対象の組み合わせで宿泊代がお得になります",
+  "booking_windows": [
+   {
+    "start": "2026-11-01T00:00:00+09:00",
+    "end": "2027-03-31T23:59:00+09:00"
+   }
+  ]
+ },
+ {
+  "id": "superdeal",
+  "program_id": "superdeal-2026-12",
+  "category": "セール",
+  "title": "スーパーディール",
+  "benefit": "対象の国内ホテルで使えるお得なセール価格。セール対象プランは通常より割引された価格で予約できます",
+  "conditions": ["対象の国内ホテルで使えるお得なセール価格", "セール対象プランは通常より割引された価格で予約できる"],
+  "howto": "対象の宿を予約する",
+  "period_text": "2026年12月1日〜12月31日",
+  "publish_from": "2026-12-01T00:00:00+09:00",
+  "booking_end": "2026-12-31T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/superdeal/",
+  "link_id": "link-superdeal",
+  "lp_title": "スーパーディール",
+  "lp_summary": "対象の国内ホテルで使えるお得なセール価格です。",
+  "top_priority": 6
+ }
+,
+ {
+  "id": "fuyutabi-shimane",
+  "program_id": "fuyutabi-shimane-2026",
+  "category": "地域クーポン",
+  "title": "冬旅しまね",
+  "benefit": "島根県内の対象プランで使えるクーポン。県内全エリア3,000円OFF、西部・隠岐エリアは5,000円OFF。",
+  "conditions": ["大人2名以上・1室15,000円（税込）以上・対象プランのみ", "先着（3,000円券1,885枚／5,000円券585枚）", "宿泊は2026年12月1日チェックイン〜"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "予約は2026年11月28日10:00〜12月28日9:59（宿泊は2027年3月26日チェックアウトまで）",
+  "publish_from": "2026-11-28T10:00:00+09:00",
+  "booking_end": "2026-12-28T09:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/movement/shimane/202611_shimane/",
+  "link_id": "link-fuyutabi-shimane",
+  "lp_title": "冬旅しまね",
+  "lp_summary": "島根県内の対象プランで使えるクーポン。県内全エリア3,000円OFF、西部・隠岐エリアは5,000円OFF。先着順（3,000円券1,885枚／5,000円券585枚）。宿泊は2027年3月26日チェックアウトまで",
+  "top_priority": 7
+ },
+ {
+  "id": "iwate-ikiru",
+  "program_id": "iwate-ikiru-2026",
+  "category": "地域クーポン",
+  "title": "岩手県 いきいき岩手 宿泊キャンペーン",
+  "benefit": "岩手県内の宿泊が1人1泊あたり宿泊費の半額まで割引（県北・沿岸エリアは上限7,000円、その他のエリアは上限5,000円）。楽天トラベルでは、1部屋の料金と大人の人数で決まる定額クーポンを配布",
+  "conditions": ["岩手県内の対象宿泊のみ", "宿泊は2027年1月4日〜2月28日", "先着順。予算上限に達すると終了"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "予約は2026年12月4日10:00〜2027年2月27日23:59（宿泊は2027年1月4日〜2月28日）",
+  "publish_from": "2026-12-04T10:00:00+09:00",
+  "booking_end": "2027-02-27T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/movement/iwate/202612_iwate/",
+  "link_id": "link-iwate-ikiru",
+  "lp_title": "岩手県 いきいき岩手 宿泊キャンペーン",
+  "lp_summary": "岩手県内の宿泊が1人1泊あたり半額まで割引（県北・沿岸は上限7,000円、その他は上限5,000円）。宿泊は2027年1月4日〜2月28日。先着順で、予算上限に達すると終了",
+  "top_priority": 8
+ },
+ {
+  "id": "akita-tokutabi-2",
+  "program_id": "akita-tokutabi-2026-2",
+  "category": "地域クーポン",
+  "title": "秋田県 得旅キャンペーン（第2弾）",
+  "benefit": "秋田県内の対象の宿で使えるクーポン。1部屋の料金に応じて1,000円〜10,000円OFF。体験・食事・地酒・特産品が付いたプラン用のクーポンは3,000円〜12,000円OFF",
+  "conditions": ["宿泊は2027年2月28日チェックアウトまで", "先着順。配布上限に達すると期間内でも配布終了", "対象プランのみ。日帰りは対象外"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "楽天トラベルの追加配布は2026年12月1日〜2027年2月27日23:59（宿泊は2027年2月28日チェックアウトまで）",
+  "publish_from": null,
+  "booking_end": "2027-02-27T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/movement/akita/202610_akita/",
+  "link_id": "link-akita-tokutabi-2",
+  "lp_title": "秋田 得旅キャンペーン（第2弾）のクーポンを見る",
+  "lp_summary": "秋田県内の対象の宿で使えるクーポン。1部屋の料金に応じて1,000円〜10,000円OFF、体験・食事付きプラン用は最大12,000円OFF。宿泊は2027年2月28日チェックアウトまで。先着順",
+  "top_priority": 9
+ },
+ {
+  "id": "matsue-fuyutabi",
+  "program_id": "matsue-fuyutabi-2026",
+  "category": "地域クーポン",
+  "title": "松江市 冬旅クーポン",
+  "benefit": "松江市内の宿泊が対象。最大7,000円OFF（島根県在住は20,000円以上で7,000円OFF、中国5県は20,000円以上で6,000円OFF、その他全国は14,000円以上で4,000円OFF／2名予約の場合）",
+  "conditions": ["松江市内の対象宿泊のみ", "宿泊対象は2027年1月4日チェックアウト〜2月28日チェックアウト", "先着順。1予約に1枚まで"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "クーポンは2026年12月2日から配布中（宿泊は2027年1月4日チェックアウト〜2月28日チェックアウト）",
+  "publish_from": "2026-12-02T10:00:00+09:00",
+  "booking_end": "2027-02-28T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/special/prj/202003/area/shimane/matsue.html",
+  "link_id": "link-matsue-fuyutabi",
+  "lp_title": "松江市 冬旅クーポン 最大7,000円OFF",
+  "lp_summary": "松江市内の宿泊が対象。島根県在住は20,000円以上で7,000円OFF、中国5県は20,000円以上で6,000円OFF、その他全国は14,000円以上で4,000円OFF（2名予約の場合）。宿泊対象は2027年1月4日チェックアウト〜2月28日チェックアウト、クーポンは12月2日から配布中（先着、1予約1枚まで）。その他2,500円・2,000円クーポンも配布中。",
+  "top_priority": 10
+ },
+ {
+  "id": "kamogawa-blue",
+  "program_id": "kamogawa-blue-2026",
+  "category": "地域クーポン",
+  "title": "Welcome! KAMOGAWA BLUE",
+  "benefit": "鴨川の宿泊が対象。10,000円・5,000円・2,000円クーポンを配布（10,000円クーポンは先着利用上限に達しました）",
+  "conditions": ["鴨川の対象宿泊のみ", "宿泊は2026年11月4日チェックイン〜12月25日チェックアウト", "先着順"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "予約は2026年9月28日〜2026年12月24日9:59（宿泊は2026年11月4日チェックイン〜12月25日チェックアウト）",
+  "publish_from": "2026-09-28T00:00:00+09:00",
+  "booking_end": "2026-12-24T09:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/movement/chiba/202608_kamogawa/",
+  "link_id": "link-kamogawa-blue",
+  "lp_title": "Welcome! KAMOGAWA BLUE 鴨川宿泊割引 最大10,000円OFF",
+  "lp_summary": "鴨川の宿泊が対象の割引クーポン。10,000円クーポンは先着利用上限に達しました。5,000円・2,000円クーポンを配布中。予約は2026年12月24日9:59まで、宿泊は12月25日チェックアウトまで。",
+  "top_priority": 11
+ },
+ {
+  "id": "yugawara-autumn",
+  "program_id": "yugawara-autumn-2026",
+  "category": "地域クーポン",
+  "title": "平日にお得に楽しむ秋の湯河原",
+  "benefit": "湯河原の宿泊が対象。5,000円クーポン（残り100枚）・3,000円連泊クーポンを配布（2,000円・1,000円クーポンは配布終了）",
+  "conditions": ["湯河原の対象宿泊のみ", "宿泊は2026年12月12日チェックアウトまで", "先着順"],
+  "howto": "楽天トラベルでクーポンを獲得してから対象の宿を予約する",
+  "period_text": "予約は2026年9月14日〜2026年12月11日23:59（宿泊は2026年9月14日チェックイン〜12月12日チェックアウト）",
+  "publish_from": "2026-09-14T00:00:00+09:00",
+  "booking_end": "2026-12-11T23:59:00+09:00",
+  "official_url": "https://travel.rakuten.co.jp/movement/kanagawa/202609_yugawara/",
+  "link_id": "link-yugawara-autumn",
+  "lp_title": "平日にお得に楽しむ秋の湯河原 最大5,000円OFF",
+  "lp_summary": "湯河原の宿泊が対象の割引クーポン。5,000円クーポン（残り100枚）と3,000円連泊クーポンを配布中。2,000円・1,000円クーポンは配布終了。予約は2026年12月11日23:59まで、宿泊は12月12日チェックアウトまで。",
+  "top_priority": 12
+ }
+]
