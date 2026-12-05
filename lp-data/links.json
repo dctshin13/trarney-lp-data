@@ -1,0 +1,228 @@
+[
+{
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Fblackfriday%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/special/blackfriday/",
+ "label": "楽天トラベル BLACK FRIDAY 特設ページ",
+ "link_id": "link-blackfriday",
+ "note": "2026-11-26発行（テキスト型）。Threadsの自己返信でも使用中。短縮URLは2026-11-28に同ページから取得",
+ "short_url": "https://a.r10.to/h9bwK4",
+ "status": "ready"
+},
+{
+ "link_id": "link-supersale",
+ "label": "楽天トラベル スーパーSALE 特設ページ",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://event.travel.rakuten.co.jp/special/supersale/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fevent.travel.rakuten.co.jp%2Fspecial%2Fsupersale%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hkSm6O"
+},
+{
+ "link_id": "link-50day",
+ "label": "50%OFFクーポン",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/camp/50luxday/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcamp%2F50luxday%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hecZ3y"
+},
+{
+ "link_id": "link-coupon-matsuri",
+ "label": "クーポンまつり",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcoupon%2Fspecial%2Fmatsuri%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hP4jTb"
+},
+{
+ "link_id": "link-superdeal",
+ "label": "スーパーディール",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/superdeal/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fsuperdeal%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hYukN9"
+},
+{
+ "link_id": "link-rakupack-20th",
+ "label": "楽天トラベル ラクパック20周年",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://img.travel.rakuten.co.jp/package/special/special-offers/20th/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fpackage%2Fspecial%2Fspecial-offers%2F20th%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hFnmDy"
+},
+{
+ "link_id": "link-ito-coupon",
+ "label": "伊東市 5,000円クーポン",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/movement/shizuoka/202608_ito/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fmovement%2Fshizuoka%2F202608_ito%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hPUyqe"
+},
+{
+ "link_id": "link-service-debut",
+ "label": "サービスデビュー",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/camp/service_debut/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcamp%2Fservice_debut%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hF6xuP"
+},
+{
+ "link_id": "link-mobile-point",
+ "label": "モバイルポイント",
+ "destination_type": "キャンペーン特設",
+ "destination_url": "https://travel.rakuten.co.jp/camp/mobile/point/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcamp%2Fmobile%2Fpoint%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hPQ2AT"
+},
+{
+ "link_id": "link-beppu-area",
+ "label": "別府温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?f_teikei=&f_query=%95%CA%95%7B%89%7B%90%F2&f_max=30&f_category=0&f_flg=&f_cd_application=&f_sort=0&f_cd_chain=&f_all_chain=0&f_su=2&f_invoice_qualified=0&f_area=12&f_chu=ooita&f_shou=beppu",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_teikei%3D%26f_query%3D%2595%25CA%2595%257B%2589%257B%2590%25F2%26f_max%3D30%26f_category%3D0%26f_flg%3D%26f_cd_application%3D%26f_sort%3D0%26f_cd_chain%3D%26f_all_chain%3D0%26f_su%3D2%26f_invoice_qualified%3D0%26f_area%3D12%26f_chu%3Dooita%26f_shou%3Dbeppu&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/h9bQ8a"
+},
+{
+ "link_id": "link-yufuin-area",
+ "label": "由布院温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?f_teikei=&f_query=%97%52%95%7A%89%40&f_max=30&f_category=0&f_flg=&f_cd_application=&f_sort=0&f_cd_chain=&f_all_chain=0&f_su=2&f_invoice_qualified=0&f_area=12&f_chu=ooita&f_shou=yufuin",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_teikei%3D%26f_query%3D%2597%2552%2595%257A%2589%2540%26f_max%3D30%26f_category%3D0%26f_flg%3D%26f_cd_application%3D%26f_sort%3D0%26f_cd_chain%3D%26f_all_chain%3D0%26f_su%3D2%26f_invoice_qualified%3D0%26f_area%3D12%26f_chu%3Dooita%26f_shou%3Dyufuin&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/h8y49e"
+},
+{
+ "link_id": "link-hakone-area",
+ "label": "箱根温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?f_teikei=&f_query=%94%A0%8D%AA&f_max=30&f_category=0&f_flg=&f_cd_application=&f_sort=0&f_cd_chain=&f_all_chain=0&f_su=2&f_invoice_qualified=0&f_area=5&f_chu=kanagawa&f_shou=hakone",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_teikei%3D%26f_query%3D%2594%25A0%258D%25AA%26f_max%3D30%26f_category%3D0%26f_flg%3D%26f_cd_application%3D%26f_sort%3D0%26f_cd_chain%3D%26f_all_chain%3D0%26f_su%3D2%26f_invoice_qualified%3D0%26f_area%3D5%26f_chu%3Dkanagawa%26f_shou%3Dhakone&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/h5M6fd"
+},
+{
+ "link_id": "link-kobe-area",
+ "label": "神戸の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?f_teikei=&f_query=%97%4C%94%6E&f_max=30&f_category=0&f_flg=&f_cd_application=&f_sort=0&f_cd_chain=&f_all_chain=0&f_su=2&f_invoice_qualified=0&f_area=9&f_chu=hyogo&f_shou=kobe",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_teikei%3D%26f_query%3D%2597%254C%2594%256E%26f_max%3D30%26f_category%3D0%26f_flg%3D%26f_cd_application%3D%26f_sort%3D0%26f_cd_chain%3D%26f_all_chain%3D0%26f_su%3D2%26f_invoice_qualified%3D0%26f_area%3D9%26f_chu%3Dhyogo%26f_shou%3Dkobe&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hPp9SG"
+},
+{
+ "link_id": "link-dogo-area",
+ "label": "道後温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?f_teikei=&f_query=%93%9D%8C%E3&f_max=30&f_category=0&f_flg=&f_cd_application=&f_sort=0&f_cd_chain=&f_all_chain=0&f_su=2&f_invoice_qualified=0&f_area=11&f_chu=ehime&f_shou=chuuyo",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_teikei%3D%26f_query%3D%2593%259D%258C%25E3%26f_max%3D30%26f_category%3D0%26f_flg%3D%26f_cd_application%3D%26f_sort%3D0%26f_cd_chain%3D%26f_all_chain%3D0%26f_su%3D2%26f_invoice_qualified%3D0%26f_area%3D11%26f_chu%3Dehime%26f_shou%3Dchuuyo&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-26",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/h55Wgp"
+ }
+,
+{
+ "link_id": "link-fuyutabi-shimane",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/movement/shimane/202611_shimane/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fmovement%2Fshimane%2F202611_shimane%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-28",
+ "verified_at": "2026-11-28T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hg6CUo"
+},
+{
+ "link_id": "link-iwate-ikiru",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/special/prj/202003/area/iwate/iwate.html",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Fprj%2F202003%2Farea%2Fiwate%2Fiwate.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-12-04",
+ "verified_at": "2026-12-04T10:00:00+09:00",
+ "short_url": "https://a.r10.to/hYkXQY"
+},
+{
+ "link_id": "link-akita-tokutabi-2",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/movement/akita/202610_akita/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fmovement%2Fakita%2F202610_akita%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-12-01",
+ "verified_at": "2026-12-01T10:00:00+09:00",
+ "short_url": "https://a.r10.to/h5nKsH"
+},
+{
+ "link_id": "link-onsentsu-area",
+ "label": "温泉津温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_max=30&l-id=topC_search_keyword&f_query=%E6%B8%A9%E6%B3%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E6%25B8%25A9%25E6%25B3%2589%25E6%25B4%25A5%25E6%25B8%25A9%25E6%25B3%2589&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-28",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00"
+},
+{
+ "link_id": "link-sanbe-area",
+ "label": "三瓶温泉の宿を探す",
+ "destination_type": "エリア検索",
+ "destination_url": "https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_max=30&l-id=topC_search_keyword&f_query=%E4%B8%89%E7%93%B6%E6%B8%A9%E6%B3%89",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E4%25B8%2589%25E7%2593%25B6%25E6%25B8%25A9%25E6%25B3%2589&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-11-28",
+ "status": "ready",
+ "verified_at": "2026-11-28T10:00:00+09:00"
+},
+{
+ "link_id": "link-matsue-fuyutabi",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/special/prj/202003/area/shimane/matsue.html",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Fprj%2F202003%2Farea%2Fshimane%2Fmatsue.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-12-02",
+ "verified_at": "2026-12-02T10:00:00+09:00"
+},
+{
+ "link_id": "link-kamogawa-blue",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/movement/chiba/202608_kamogawa/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fmovement%2Fchiba%2F202608_kamogawa%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-09-28",
+ "verified_at": "2026-09-28T00:00:00+09:00"
+},
+{
+ "link_id": "link-yugawara-autumn",
+ "status": "ready",
+ "destination_url": "https://travel.rakuten.co.jp/movement/kanagawa/202609_yugawara/",
+ "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/132ebf1b.42b3735b.132ebf1c.95f3931f/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fmovement%2Fkanagawa%2F202609_yugawara%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9",
+ "created_at": "2026-09-14",
+ "verified_at": "2026-09-14T00:00:00+09:00"
+}
+]
