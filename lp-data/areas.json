@@ -1,0 +1,133 @@
+[
+ {
+  "id": "beppu",
+  "name": "別府温泉",
+  "prefecture": "大分県",
+  "description": "源泉数・湧出量ともに日本有数の温泉地。鉄輪・明礬など個性の違う湯のエリアが集まり、初めての温泉旅行でも選びやすい王道の行き先。",
+  "lp_title": "別府温泉の宿を探す",
+  "link_id": "link-beppu-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": [
+   "グランドメルキュール別府湾リゾート＆スパ",
+   "別府八湯 御宿 野乃別府",
+   "大江戸温泉物語 別府清風",
+   "別府温泉 ホテル白菊",
+   "別府鉄輪温泉 山荘 神和苑"
+  ]
+ },
+ {
+  "id": "yufuin",
+  "name": "由布院温泉",
+  "prefecture": "大分県",
+  "description": "由布岳を望む温泉地。金鱗湖や湯の坪街道の散策と合わせて、ゆっくり過ごす滞在型の旅に向く。",
+  "lp_title": "由布院温泉の宿を探す",
+  "link_id": "link-yufuin-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "hakone",
+  "name": "箱根温泉",
+  "prefecture": "神奈川県",
+  "description": "関東からのアクセスが良く、ロープウェイや美術館など観光の要素も多い定番の温泉地。",
+  "lp_title": "箱根温泉の宿を探す",
+  "link_id": "link-hakone-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "atami",
+  "name": "熱海温泉",
+  "prefecture": "静岡県",
+  "description": "海沿いの温泉地。東京から近く、1泊の小旅行や記念日の利用が多い。",
+  "lp_title": "熱海温泉の宿を探す",
+  "link_id": "link-atami-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "kusatsu",
+  "name": "草津温泉",
+  "prefecture": "群馬県",
+  "description": "湯畑で知られる名湯。強い泉質と温泉街の散策が一体になった、温泉そのものを楽しむ行き先。",
+  "lp_title": "草津温泉の宿を探す",
+  "link_id": "link-kusatsu-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "arima",
+  "name": "有馬温泉",
+  "prefecture": "兵庫県",
+  "description": "金泉・銀泉で知られる古湯。神戸・大阪からの日帰り・1泊のどちらでも使いやすい。",
+  "lp_title": "有馬温泉の宿を探す",
+  "link_id": "link-arima-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "dogo",
+  "name": "道後温泉",
+  "prefecture": "愛媛県",
+  "description": "道後温泉本館を中心に広がる日本最古級の温泉地。松山市内の観光と合わせて回りやすい。",
+  "lp_title": "道後温泉の宿を探す",
+  "link_id": "link-dogo-area",
+  "campaign_ids": [
+   "supersale",
+   "blackfriday",
+   "50day",
+   "coupon-matsuri"
+  ],
+  "examples": []
+ },
+ {
+  "id": "onsentsu",
+  "name": "温泉津温泉",
+  "prefecture": "島根県",
+  "description": "石見銀山の湯治場として栄えた温泉地。昔ながらの温泉街が残り、散策と合わせて楽しめる。冬旅しまねの西部エリア限定クーポンの対象エリア。",
+  "link_id": "link-onsentsu-area",
+  "campaign_ids": ["fuyutabi-shimane"],
+  "examples": [],
+  "examples_note": "実例はきなこが楽天トラベル売れ筋ランキングを確認して順次追加する"
+ },
+ {
+  "id": "sanbe",
+  "name": "三瓶温泉",
+  "prefecture": "島根県",
+  "description": "三瓶山のふもとに湧く温泉。登山や自然散策の拠点にしやすい、静かな山あいの湯。冬旅しまねの西部エリア限定クーポンの対象エリア。",
+  "link_id": "link-sanbe-area",
+  "campaign_ids": ["fuyutabi-shimane"],
+  "examples": [],
+  "examples_note": "実例はきなこが楽天トラベル売れ筋ランキングを確認して順次追加する"
+ }
+]
