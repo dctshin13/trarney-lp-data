@@ -1,0 +1,24 @@
+name: mirror
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: dctshin13/trarney-data
+          path: src
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: copy lp-data
+        run: |
+          mkdir -p lp-data
+          cp src/lp-data/campaigns.json src/lp-data/areas.json src/lp-data/links.json src/lp-data/feature.json lp-data/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lp-data
+          git diff --cached --quiet || git commit -m "Add lp-data mirror"
+          git push
